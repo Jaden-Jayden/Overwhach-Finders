@@ -11,7 +11,7 @@ $form.addEventListener("submit", async (e) => {
 	const reponse = await fetch("https://overfast-api.tekrop.fr/maps");
 	const data = await reponse.json();
     
-    console.log(data.location)
+    console.log(data)
 
     const done = data.location + map
 
@@ -19,6 +19,6 @@ $form.addEventListener("submit", async (e) => {
 
 	for (let i = 0; i < data.length; i++) {
         console.log(maplength);
-         console.log(data.location + map);
+         console.log(data.location +  + map);
     }
 });
